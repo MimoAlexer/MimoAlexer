@@ -26,6 +26,21 @@ Exploring square packing through numerical optimization, independent geometric c
 
 [Chasing a 1979 square-packing record ↗](https://alexanderlehmann.dev/posts/chasing-a-1979-square-packing-record/)
 
+### December computational studies
+
+Thirteen reproducible computational experiments published with methods, results tables, research PDFs and explicit limitations. The studies use simulated or synthetic workloads rather than claiming new physical measurements.
+
+| Study | Selected result |
+| --- | --- |
+| [Variance at One Tick](https://alexanderlehmann.dev/posts/variance-at-one-tick/) | A balanced floating-point merge returned 2,048× the exact variance on a constructed input. |
+| [Where did the plate go?](https://alexanderlehmann.dev/posts/where-did-the-plate-go/) | A sampled distance field lost thin geometry; merely reducing tracing steps could not recover missing zero crossings. |
+| [Eleven turns ahead](https://alexanderlehmann.dev/posts/eleven-turns-ahead/) | An orbital integrator's accurate-looking endpoint concealed almost eleven excess revolutions in the tested model. |
+| [The second rounding](https://alexanderlehmann.dev/posts/the-second-rounding/) | Resizing and requantizing reversed the advantage of blue-noise dithering in a tested gradient. |
+| [Project Mender](https://alexanderlehmann.dev/posts/project-mender-when-scratches-move/) | Concentrating simulated repair sites helped predictable damage and hurt when that damage moved. |
+| [Project Prism](https://alexanderlehmann.dev/posts/project-prism-red-cabbage-ph/) | Color calibration transferred poorly across published red-cabbage pigment series in a simulated camera. |
+
+[All thirteen research articles and PDFs ↗](https://alexanderlehmann.dev/#posts)
+
 ## Selected projects
 
 | Project | Description | Stack |
