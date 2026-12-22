@@ -1,55 +1,56 @@
-# Alex / MimoAlexer
+# Alexander Lehmann / MimoAlexer
 
-I build software with a focus on **Rust, performance, and thoughtful interfaces**.
+**Software development · Systems programming · Computational research**
 
-Interested in concurrent systems, software architecture, graphics, and developer tools.
+I build software with a focus on Rust, correctness and performance. I'm especially interested in how algorithms behave at scale, how systems fit together, and how to turn computational experiments into reproducible results.
 
-## Currently building: OpenTrack
+[Research journal ↗](https://alexanderlehmann.dev) · [Repositories ↗](https://github.com/MimoAlexer?tab=repositories)
 
-[**OpenTrack**](https://github.com/MimoAlexer/OpenTrack) is my self-hosted alternative to Linear, bringing issue tracking, rich documents, and team collaboration into one workspace.
+## Research & open-source contributions
 
-Built with **Rust, Axum, PostgreSQL, React, TypeScript, and Tauri**, with a shared interface for the browser and Linux desktop.
+### Covering arrays — CA(73; 3, 28, 3)
 
-Actively developing its workflows, collaboration features, and broader project-management capabilities.
+Contributed a 73-row strength-three ternary covering array for 28 factors to [ca-tools](https://github.com/chrispbsmolen/ca-tools).
 
-## Tech stack
+- **74 → 73 rows:** improved the repository's listed upper bound at the time of submission.
+- **88,452 interactions:** all verified exhaustively by the upstream checker.
+- **Merged upstream:** [Pull request #90](https://github.com/chrispbsmolen/ca-tools/pull/90), November 2026.
 
-### Languages
+The construction builds on earlier work by Alexander LaVerdi and Christopher Smolen. The improvement is a verified upper bound, not a proof of optimality.
 
-![Rust](https://img.shields.io/badge/Rust-181717?style=for-the-badge&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+[Research write-up ↗](https://alexanderlehmann.dev/posts/73-row-covering-array/)
 
-### Web & desktop
+### Computational geometry
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-24C8D8?style=for-the-badge&logo=tauri&logoColor=black)
-![Axum](https://img.shields.io/badge/Axum-181717?style=for-the-badge&logo=rust&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+Exploring square packing through numerical optimization, independent geometric checks and reproducible experiments. The search did not establish a smaller packing; the write-up documents the approach and verification limits.
 
-### Data & tooling
+[Chasing a 1979 square-packing record ↗](https://alexanderlehmann.dev/posts/chasing-a-1979-square-packing-record/)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![TOML](https://img.shields.io/badge/TOML-9C4121?style=for-the-badge&logo=toml&logoColor=white)
+## Selected projects
 
-### Graphics & engines
+| Project | Description | Stack |
+| --- | --- | --- |
+| [**OpenTrack**](https://github.com/MimoAlexer/OpenTrack) | Self-hosted workspace for issues, projects, documents and team collaboration across web and Linux desktop. | Rust, Axum, PostgreSQL, React, Tauri |
+| [**Ratio**](https://github.com/MimoAlexer/ratio) | Developer-focused issue tracker with notes, milestone dependencies and release insights. | Rust, Axum, SQLx, Maud |
+| [**EconomySim**](https://github.com/MimoAlexer/EconomySim) | Deterministic, data-driven economy simulation with an interactive terminal interface. | Rust, Ratatui, XML |
+| [**Advent of Code**](https://github.com/MimoAlexer/advent-of-code-2026) | Algorithmic puzzle implementations, test cases and documented solution techniques. | Rust |
 
-![Vulkan](https://img.shields.io/badge/Vulkan-AC162C?style=for-the-badge&logo=vulkan&logoColor=white)
-![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
-![Bevy](https://img.shields.io/badge/Bevy-232326?style=for-the-badge&logo=bevy&logoColor=white)
-![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+[2023](https://github.com/MimoAlexer/advent-of-code-2023) · [2024](https://github.com/MimoAlexer/advent-of-code-2024) · [2026](https://github.com/MimoAlexer/advent-of-code-2026)
 
-## GitHub stats
+## Technical interests
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=MimoAlexer&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true)
+- **Systems:** concurrency, storage engines, networking and performance engineering.
+- **Graphics & compute:** GPU programming, CUDA, Vulkan and real-time rendering.
+- **Algorithms:** combinatorial optimization, simulation, numerical methods and verification.
+- **Software engineering:** reliable backends, developer tools, automated testing and interactive interfaces.
 
-![GitHub streak](https://nirzak-streak-stats.vercel.app/?user=MimoAlexer&theme=github-dark-blue&hide_border=true)
+## Tools
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MimoAlexer&layout=compact&theme=github_dark&hide_border=true&langs_count=8)
+![Rust](https://img.shields.io/badge/Rust-202020?style=flat-square&logo=rust&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-202020?style=flat-square&logo=dotnet&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-202020?style=flat-square&logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-202020?style=flat-square&logo=postgresql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-202020?style=flat-square&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-202020?style=flat-square&logo=git&logoColor=white)
+
+Rust first, with other languages and tools chosen to fit the problem. I use AI-assisted development where useful and value verifiable tests, clear documentation and honest reporting of limitations.
