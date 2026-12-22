@@ -52,6 +52,19 @@ Thirteen reproducible computational experiments published with methods, results 
 
 [2023](https://github.com/MimoAlexer/advent-of-code-2023) · [2024](https://github.com/MimoAlexer/advent-of-code-2024) · [2026](https://github.com/MimoAlexer/advent-of-code-2026)
 
+## Open-source tools
+
+MIT-licensed projects from the December engineering batch.
+
+| Area | Projects |
+| --- | --- |
+| Systems and languages | [Edgeweave](https://github.com/MimoAlexer/edgeweave) · digital circuit simulator; [Chalkstep](https://github.com/MimoAlexer/chalkstep) · compiler, bytecode VM and debugger; [Queueforge](https://github.com/MimoAlexer/queueforge) · scheduling simulator |
+| Developer tooling | [Lockpaths](https://github.com/MimoAlexer/lockpaths) · Cargo dependency analysis; [Pathquill](https://github.com/MimoAlexer/pathquill) · directory snapshots; [Rankline](https://github.com/MimoAlexer/rankline) · directed graph visualization |
+| Graphics and simulation | [Glyphloom](https://github.com/MimoAlexer/glyphloom) · glyph atlas packing; [Seamcheck](https://github.com/MimoAlexer/seamcheck-stl) · mesh topology inspection; [Tablewave](https://github.com/MimoAlexer/tablewave) · shallow-water simulation |
+| Data and signals | [Rivulet](https://github.com/MimoAlexer/rivulet-csv-sql) · CSV query engine; [Tidepcap](https://github.com/MimoAlexer/tidepcap) · offline capture analysis; [Sweepglass](https://github.com/MimoAlexer/sweepglass) · WAV analysis and spectrograms |
+
+[**Computational experiments**](https://github.com/MimoAlexer/computational-experiments) — source code and reproduction notes for twelve of the December research studies.
+
 ## Technical interests
 
 - **Systems:** concurrency, storage engines, networking and performance engineering.
